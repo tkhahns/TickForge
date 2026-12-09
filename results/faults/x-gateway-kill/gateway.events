@@ -1,0 +1,61 @@
+{"src":"gateway","event":"gw_up","seq":1,"n":0,"ts_ns":1794394518148279583,"mono_ns":1239967379469}
+{"src":"gwsim","event":"inject_gw_kill","seq":1,"n":0,"ts_ns":1794394518446541273,"mono_ns":1240265641166}
+{"src":"gateway","event":"gw_down","seq":102,"n":0,"ts_ns":1794394518446752754,"mono_ns":1240265852677,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":102,"n":1,"ts_ns":1794394518451140919,"mono_ns":1240270240816}
+{"src":"gwsim","event":"inject_gw_kill","seq":2,"n":0,"ts_ns":1794394518747635309,"mono_ns":1240566735219}
+{"src":"gateway","event":"gw_down","seq":222,"n":0,"ts_ns":1794394518747776214,"mono_ns":1240566876111,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":222,"n":0,"ts_ns":1794394518748304211,"mono_ns":1240567404137}
+{"src":"gwsim","event":"inject_gw_kill","seq":3,"n":0,"ts_ns":1794394519048661228,"mono_ns":1240867761150}
+{"src":"gateway","event":"gw_down","seq":342,"n":0,"ts_ns":1794394519048736740,"mono_ns":1240867836704,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":342,"n":1,"ts_ns":1794394519049201489,"mono_ns":1240868301444}
+{"src":"gwsim","event":"inject_gw_kill","seq":4,"n":0,"ts_ns":1794394519350134734,"mono_ns":1241169234591}
+{"src":"gateway","event":"gw_down","seq":463,"n":0,"ts_ns":1794394519350310121,"mono_ns":1241169410056,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":463,"n":0,"ts_ns":1794394519351151076,"mono_ns":1241170251042}
+{"src":"gwsim","event":"inject_gw_kill","seq":5,"n":0,"ts_ns":1794394519651259100,"mono_ns":1241470359049}
+{"src":"gateway","event":"gw_down","seq":583,"n":0,"ts_ns":1794394519651377781,"mono_ns":1241470477756,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":583,"n":1,"ts_ns":1794394519651879334,"mono_ns":1241470979292}
+{"src":"gwsim","event":"inject_gw_kill","seq":6,"n":0,"ts_ns":1794394519952527546,"mono_ns":1241771627563}
+{"src":"gateway","event":"gw_down","seq":704,"n":0,"ts_ns":1794394519952641831,"mono_ns":1241771741703,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":704,"n":0,"ts_ns":1794394519953330166,"mono_ns":1241772430183}
+{"src":"gwsim","event":"inject_gw_kill","seq":7,"n":0,"ts_ns":1794394520253676428,"mono_ns":1242072776429}
+{"src":"gateway","event":"gw_down","seq":824,"n":0,"ts_ns":1794394520253809960,"mono_ns":1242072909979,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":824,"n":1,"ts_ns":1794394520254250282,"mono_ns":1242073350320}
+{"src":"gwsim","event":"inject_gw_kill","seq":8,"n":0,"ts_ns":1794394520555089761,"mono_ns":1242374189117}
+{"src":"gateway","event":"gw_down","seq":945,"n":0,"ts_ns":1794394520555182297,"mono_ns":1242374282324,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":945,"n":0,"ts_ns":1794394520555674957,"mono_ns":1242374774987}
+{"src":"gwsim","event":"inject_gw_kill","seq":9,"n":0,"ts_ns":1794394520856155440,"mono_ns":1242675255396}
+{"src":"gateway","event":"gw_down","seq":1065,"n":0,"ts_ns":1794394520856300419,"mono_ns":1242675400444,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1065,"n":1,"ts_ns":1794394520856822326,"mono_ns":1242675922383}
+{"src":"gwsim","event":"inject_gw_kill","seq":10,"n":0,"ts_ns":1794394521157548483,"mono_ns":1242976648561}
+{"src":"gateway","event":"gw_down","seq":1186,"n":0,"ts_ns":1794394521157640764,"mono_ns":1242976740784,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1186,"n":0,"ts_ns":1794394521158138622,"mono_ns":1242977238667}
+{"src":"gwsim","event":"inject_gw_kill","seq":11,"n":0,"ts_ns":1794394521459051351,"mono_ns":1243278151297}
+{"src":"gateway","event":"gw_down","seq":1307,"n":0,"ts_ns":1794394521459209929,"mono_ns":1243278309990,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1307,"n":0,"ts_ns":1794394521459612277,"mono_ns":1243278712337}
+{"src":"gwsim","event":"inject_gw_kill","seq":12,"n":0,"ts_ns":1794394521760016888,"mono_ns":1243579116985}
+{"src":"gateway","event":"gw_down","seq":1427,"n":0,"ts_ns":1794394521760119854,"mono_ns":1243579219924,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1427,"n":0,"ts_ns":1794394521760554431,"mono_ns":1243579654508}
+{"src":"gwsim","event":"inject_gw_kill","seq":13,"n":0,"ts_ns":1794394522061212784,"mono_ns":1243880312812}
+{"src":"gateway","event":"gw_down","seq":1547,"n":0,"ts_ns":1794394522061283120,"mono_ns":1243880383199,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1547,"n":1,"ts_ns":1794394522061768222,"mono_ns":1243880868325}
+{"src":"gwsim","event":"inject_gw_kill","seq":14,"n":0,"ts_ns":1794394522362566990,"mono_ns":1244181667113}
+{"src":"gateway","event":"gw_down","seq":1668,"n":0,"ts_ns":1794394522362622660,"mono_ns":1244181722700,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1668,"n":0,"ts_ns":1794394522363092456,"mono_ns":1244182192546}
+{"src":"gwsim","event":"inject_gw_kill","seq":15,"n":0,"ts_ns":1794394522663677140,"mono_ns":1244482777256}
+{"src":"gateway","event":"gw_down","seq":1788,"n":0,"ts_ns":1794394522663783815,"mono_ns":1244482883835,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1788,"n":1,"ts_ns":1794394522664374240,"mono_ns":1244483474321}
+{"src":"gwsim","event":"inject_gw_kill","seq":16,"n":0,"ts_ns":1794394522965064880,"mono_ns":1244784165014}
+{"src":"gateway","event":"gw_down","seq":1909,"n":0,"ts_ns":1794394522965200582,"mono_ns":1244784300624,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":1909,"n":0,"ts_ns":1794394522965628213,"mono_ns":1244784728358}
+{"src":"gwsim","event":"inject_gw_kill","seq":17,"n":0,"ts_ns":1794394523266115296,"mono_ns":1245085215449}
+{"src":"gateway","event":"gw_down","seq":2029,"n":0,"ts_ns":1794394523266188965,"mono_ns":1245085289009,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":2029,"n":1,"ts_ns":1794394523266713481,"mono_ns":1245085813602}
+{"src":"gwsim","event":"inject_gw_kill","seq":18,"n":0,"ts_ns":1794394523567586500,"mono_ns":1245386686622}
+{"src":"gateway","event":"gw_down","seq":2150,"n":0,"ts_ns":1794394523567653680,"mono_ns":1245386753807,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":2150,"n":0,"ts_ns":1794394523568134783,"mono_ns":1245387234939}
+{"src":"gwsim","event":"inject_gw_kill","seq":19,"n":0,"ts_ns":1794394523868701644,"mono_ns":1245687801808}
+{"src":"gateway","event":"gw_down","seq":2270,"n":0,"ts_ns":1794394523868785730,"mono_ns":1245687885877,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":2270,"n":1,"ts_ns":1794394523869324022,"mono_ns":1245688424199}
+{"src":"gwsim","event":"inject_gw_kill","seq":20,"n":0,"ts_ns":1794394524170037603,"mono_ns":1245989137734}
+{"src":"gateway","event":"gw_down","seq":2391,"n":0,"ts_ns":1794394524170094811,"mono_ns":1245989194897,"note":"connection reset"}
+{"src":"gateway","event":"gw_up","seq":2391,"n":0,"ts_ns":1794394524170557927,"mono_ns":1245989658103}

@@ -1,0 +1,3 @@
+90 lines, 90 completed calls
+thread                syscall       result       calls   mean us   p50 us   p99 us    max us  total ms
+3431 tf-processor     sendto        ok              90      80.6     82.0    200.0     200.0       7.3

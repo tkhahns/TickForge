@@ -1,0 +1,8 @@
+27,055,303 rows: 541.1 MB raw columns -> 168.6 MB parquet (3.2x smaller, 6.2 bytes/row, 26 row groups, zstd)
+  ts      checksum    2987604568440990070  match
+  locate  checksum             3453120593  match
+  price   checksum         76813398745600  match
+  qty     checksum           665416437200  match
+  type    checksum             2211020889  match
+  side    checksum             2015099610  match
+read-back checksums match

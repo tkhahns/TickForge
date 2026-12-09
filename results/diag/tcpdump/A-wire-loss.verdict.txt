@@ -1,0 +1,16 @@
+capture: 179,904 feed datagrams to port 30001 carrying 7,996,955 messages over 5.08 s, 20 heartbeats, 1 session(s)
+wire:    89 sequence gaps (3,926 messages missing), 0 duplicates, 0 overlapping
+           + 0.038559 s  expected 77833, next packet starts 77877: 44 messages missing
+           + 0.083323 s  expected 166747, next packet starts 166790: 43 messages missing
+           + 0.127444 s  expected 255589, next packet starts 255635: 46 messages missing
+           + 0.172164 s  expected 344429, next packet starts 344473: 44 messages missing
+           + 0.216303 s  expected 433315, next packet starts 433358: 43 messages missing
+           ... and 84 more
+recover: 89 re-requests to port 30002 asking for 3,926 messages, 89 replies carrying 3,926 messages; 0 snapshot connections to TCP port 30003
+tcpdump: 0 packets dropped by the capture itself
+handler: 89 gaps (3,926 messages), 89 re-requests, 0 snapshots loaded, RcvbufErrors 0, socket drops 0, applied 8,000,881 messages, book checksums 2,682 ok / 0 bad
+verdict: ON THE WIRE: the capture has the same holes the handler saw. The packets never reached this host's stack; look at the sender, the switch and the NIC, not at the handler.
+   19:11:12.325890 IP 127.0.0.1.51924 > 127.0.0.1.30002: UDP, length 20
+   19:11:12.325961 IP 127.0.0.1.30002 > 127.0.0.1.51924: UDP, length 1398
+   19:11:12.370357 IP 127.0.0.1.51924 > 127.0.0.1.30002: UDP, length 20
+   19:11:12.370776 IP 127.0.0.1.30002 > 127.0.0.1.51924: UDP, length 1378

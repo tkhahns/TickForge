@@ -1,0 +1,17 @@
+sim: sent 352000805 msgs in 7902016 packets over 22.00 s = 16.00 M msg/s, 359 k pkt/s, 3.98 Gbit/s payload; dropped at source 0, swapped 0, duplicated 0 pkts; max lag behind schedule 46090 us
+==== feed handler report ====
+messages applied   25421667 in 0.90 s = 28.39 M msg/s average, 14.42 M msg/s peak second  (after discarding 2.0 s / 29075175 msgs of warm-up)
+packets            7157789 received, 2.2 per recvmmsg call (3195876 calls, 1725540 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 1 (66480 msgs), re-requests 303375, replies 303363 (0 stale), duplicates 1, unrecoverable 2, skipped msgs 297503963, stash drops 6956700
+loss counters      kernel RcvbufErrors 23100, socket drops 23100, softnet backlog drops 0, ring-full spins 132682044
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 570815, checksums ok 13657 bad 44, unknown_ref 99012, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 23302237, delete 20400917, replace 5021037, execute 3503451, cancel 2255499
+cost per message   recvmmsg 229.4 ns + sequence/decode/apply 44.4 ns = 273.8 ns full path
+cost per packet    recvmmsg 815 ns, sequence/decode/apply 4438 ns
+latency (timer overhead of 5.2 ns is included in each per-message sample)
+  decode+apply per message             n=332744     mean=96.1     p50=29      p90=209     p99=407     p99.9=687      p99.99=23295     max=571817 ns
+  decode+apply per msg, packet mean    n=35753      mean=76.3     p50=70      p90=98      p99=126     p99.9=799      p99.99=3551      max=40415 ns
+  recvmmsg return -> book updated      n=35753      mean=227777348.7 p50=228589567 p90=251658239 p99=263853553 p99.9=263853553 p99.99=263853553 max=263853553 ns
+  gap open -> gap closed               n=1          mean=20816833.0 p50=20816833 p90=20816833 p99=20816833 p99.9=20816833 p99.99=20816833  max=20816833 us
+RESULT             FAIL (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

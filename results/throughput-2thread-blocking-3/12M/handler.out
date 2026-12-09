@@ -1,0 +1,17 @@
+handler: 239.1.1.1:30001 on 127.0.0.1, SO_RCVBUF 128 MiB, ring 65536 slots x 2048 B, order map 2097152 slots, reader + processor (2 threads), spin: plain, hypervisor detected
+
+==== feed handler report ====
+messages applied   239996815 in 20.00 s = 12.00 M msg/s average, 12.02 M msg/s peak second  (after discarding 2.0 s / 24004168 msgs of warm-up)
+packets            5385593 received, 3.5 per recvmmsg call (1535858 calls, 1325247 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 500008, checksums ok 66439 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 111740432, delete 99502506, replace 24541656, execute 17125671, cancel 11024279
+cost per message   recvmmsg 15.0 ns + sequence/decode/apply 65.4 ns = 80.4 ns full path
+cost per packet    recvmmsg 668 ns, sequence/decode/apply 2915 ns
+latency (timer overhead of 5.2 ns is included in each per-message sample)
+  decode+apply per message             n=3749989    mean=69.9     p50=26      p90=173     p99=291     p99.9=399      p99.99=11775     max=199452 ns
+  decode+apply per msg, packet mean    n=757345     mean=63.1     p50=54      p90=90      p99=115     p99.9=503      p99.99=1711      max=35645 ns
+  recvmmsg return -> book updated      n=757345     mean=199591.0 p50=54271   p90=319487  p99=3801087 p99.9=7012351  p99.99=7340031   max=7406020 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

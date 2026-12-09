@@ -1,0 +1,1 @@
+sim: sent 8000881 msgs in 179879 packets over 4.00 s = 2.00 M msg/s, 45 k pkt/s, 0.50 Gbit/s payload; dropped at source 89, swapped 0, duplicated 0 pkts; max lag behind schedule 0 us

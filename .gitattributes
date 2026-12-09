@@ -1,0 +1,5 @@
+# Shell scripts and sources must keep LF endings even when checked out on Windows.
+* text=auto eol=lf
+*.parquet binary
+*.pcap binary
+*.tar.gz binary

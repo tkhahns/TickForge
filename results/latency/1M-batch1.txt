@@ -1,0 +1,18 @@
+sim: sent 12000026 msgs in 272515 packets over 12.00 s = 1.00 M msg/s, 23 k pkt/s, 0.25 Gbit/s payload; dropped at source 0, swapped 0, duplicated 0 pkts; max lag behind schedule 2458 us
+==== feed handler report ====
+messages applied   9999809 in 10.00 s = 1.00 M msg/s average, 1.00 M msg/s peak second  (after discarding 2.0 s / 2000217 msgs of warm-up)
+packets            225058 received, 1.0 per recvmmsg call (223499 calls, 48658091 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 500020, checksums ok 2928 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 5304936, delete 4264419, replace 1130862, execute 788564, cancel 508317
+cost per message   recvmmsg 26.6 ns + sequence/decode/apply 81.5 ns = 108.2 ns full path
+cost per packet    recvmmsg 1183 ns, sequence/decode/apply 3623 ns
+latency (timer overhead of 8.2 ns is included in each per-message sample)
+  decode+apply per message             n=156325     mean=86.7     p50=27      p90=225     p99=367     p99.9=583      p99.99=12031     max=236664 ns
+  decode+apply per msg, packet mean    n=31644      mean=78.6     p50=74      p90=118     p99=177     p99.9=551      p99.99=2399      max=3430 ns
+  recvmmsg return -> book updated      n=31644      mean=4421.0   p50=3423    p90=5567    p99=26623   p99.9=120831   p99.99=401407    max=740976 ns
+  kernel rx stamp -> book updated      n=31644      mean=6864.3   p50=4799    p90=7231    p99=65023   p99.9=212991   p99.99=745471    max=1385607 ns
+  sender stamp -> book updated         n=31644      mean=8232.3   p50=5887    p90=8959    p99=67583   p99.9=215039   p99.99=745471    max=1387519 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

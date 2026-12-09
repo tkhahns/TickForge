@@ -1,0 +1,7 @@
+configuration                                order map   mean ns/msg         p50           p99         p99.9            p99.99
+50,000 live orders                               4 MiB     22.4-26.9        22.0    66.0-153.0   185.0-267.0       423.0-483.0
+500,000 live orders                             32 MiB     51.0-53.6        23.0   283.0-287.0   387.0-411.0    9855.0-12287.0
+2,000,000 live orders                          128 MiB     54.9-55.6        24.0   295.0-299.0   403.0-415.0   10623.0-11263.0
+500,000 live, huge pages off                    32 MiB     54.9-56.6        23.0   295.0-299.0   423.0-435.0   10367.0-10879.0
+500,000 live, prefetch off                      32 MiB     52.0-53.2        23.0   279.0-287.0   379.0-407.0   10751.0-11775.0
+two-thread ring, saturated, 500,000 live        32 MiB     54.6-57.9   = 17.3-18.3 M msg/s, every message delivered: True

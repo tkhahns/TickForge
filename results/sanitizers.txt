@@ -1,0 +1,6 @@
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 2026-11-11T11:11Z
+Each build runs: wire_test, seq_test, gateway_test (kill + freeze), tick_store_test, bench_ring,
+a feed pair with loss + reorder + duplicates + tick store, and a feed pair with a stall, a publisher
+restart and a burst the re-request server refuses to answer (snapshot resync).
+ThreadSanitizer: test exit codes wire=0 seq=0 gateway=0 tick_store=0 ring=0; pair 1 checksums ok 746 bad 0; pair 2 checksums ok 1029 bad 0, snapshots loaded 1; sanitizer reports: 0
+AddressSanitizer + UBSan: test exit codes wire=0 seq=0 gateway=0 tick_store=0 ring=0; pair 1 checksums ok 746 bad 0; pair 2 checksums ok 1029 bad 0, snapshots loaded 1; sanitizer reports: 0

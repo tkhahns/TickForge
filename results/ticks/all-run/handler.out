@@ -1,0 +1,18 @@
+handler: 239.1.1.1:30001 on 127.0.0.1, SO_RCVBUF 128 MiB, ring 65536 slots x 2048 B, order map 2097152 slots, inline (1 thread), tick store on, spin: plain, hypervisor detected
+
+==== feed handler report ====
+messages applied   10001421 in 5.00 s = 2.00 M msg/s average, 2.00 M msg/s peak second
+packets            227577 received, 10.7 per recvmmsg call (21249 calls, 19136558 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 499985, checksums ok 2441 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 4472671, delete 3527264, replace 931169, execute 649858, cancel 418018
+tick store         9998980 rows written to /root/tfwork/ticks/all (all), 0 dropped at the queue
+cost per message   recvmmsg 16.0 ns + sequence/decode/apply 97.3 ns = 113.4 ns full path
+cost per packet    recvmmsg 705 ns, sequence/decode/apply 4277 ns
+latency (timer overhead of 6.0 ns is included in each per-message sample)
+  decode+apply per message             n=156328     mean=99.0     p50=32      p90=199     p99=343     p99.9=663      p99.99=26623     max=215595 ns
+  decode+apply per msg, packet mean    n=32000      mean=94.0     p50=80      p90=122     p99=283     p99.9=1247     p99.99=4351      max=26240 ns
+  recvmmsg return -> book updated      n=32000      mean=42196.3  p50=29183   p90=84991   p99=198655  p99.9=679935   p99.99=2981887   max=3649342 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

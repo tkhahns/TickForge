@@ -1,0 +1,12 @@
+build/
+build-tsan/
+build-asan/
+.venv/
+.git/
+.claude/
+.vscode/
+results/
+*.tar.gz
+*.pcap
+*.parquet
+TickForge Build Guide.md

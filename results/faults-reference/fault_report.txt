@@ -1,0 +1,15 @@
+scenario             trials missed | detect mean      p95    worst | recover mean      p95    worst   (ms)
+----------------------------------------------------------------------------------------------------------
+Packet loss             134      0 |        0.45     0.83     0.87 |         1.19     1.57     5.85
+Reordering              134      0 |        0.43     0.83     0.90 |         0.46     0.86     0.94
+Feed stall               20      0 |         749      749      749 |        2,001    2,001    2,002
+Publisher restart        20      0 |         200      201      201 |          204      205      205
+Gateway hang             20      0 |         999    1,000    1,000 |        1,501    1,501    1,501
+Burst loss                1      0 |        6.41     6.41     6.41 |         21.3     21.3     21.3   (not in the mean)
+Gateway kill             20      0 |        0.11     0.17     0.22 |         0.63     0.81     1.46   (not in the mean)
+----------------------------------------------------------------------------------------------------------
+Mean of 5                          |         390                   |          741
+
+MTTD 0.39 s   MTTR 0.74 s   (mean over 5 scenario means)
+clock: monotonic (CLOCK_MONOTONIC_RAW, one host)
+parameters: trials=20, stall_ms=2000, reset_ms=200, hang_ms=1500, silence_timeout_ms=750, gateway_heartbeat_timeout_ms=1000, gateway_heartbeat_ms=250, reorder_wait_us=500, rerequest_retry_ms=50, rate_msgs_per_s=2000000, drop_every=2000, loss_secs=6, path=loopback multicast, one host, date=2026-11-11T10:55:24Z, kernel=6.18.33.2-microsoft-standard-WSL2, cpu=Intel(R) Core(TM) Ultra 7 155U, git=none

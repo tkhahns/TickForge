@@ -1,0 +1,4 @@
+   10.0 s   monotonic_raw x1.0000   monotonic x1.0000   wall x1.0000
+   20.0 s   monotonic_raw x1.0000   monotonic x1.0000   wall x1.0000
+total over 20.0 host seconds: monotonic_raw x1.0000, monotonic x1.0000, wall x1.0000
+guest raw clock matches the host: TickForge's time base is correct

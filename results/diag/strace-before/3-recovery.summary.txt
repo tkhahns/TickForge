@@ -1,0 +1,5 @@
+775 lines, 775 completed calls
+thread                syscall       result       calls   mean us   p50 us   p99 us    max us  total ms
+478 tf-processor      recvfrom      EAGAIN         595      43.6     42.0    100.0     165.0      25.9
+478 tf-processor      sendto        ok              90      86.1     83.0    172.0     172.0       7.8
+478 tf-processor      recvfrom      ok              90      42.2     42.0    110.0     110.0       3.8

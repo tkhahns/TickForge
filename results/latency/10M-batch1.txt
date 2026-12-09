@@ -1,0 +1,18 @@
+sim: sent 120000018 msgs in 2696380 packets over 12.00 s = 10.00 M msg/s, 225 k pkt/s, 2.49 Gbit/s payload; dropped at source 0, swapped 0, duplicated 0 pkts; max lag behind schedule 4426 us
+==== feed handler report ====
+messages applied   99998674 in 10.00 s = 10.00 M msg/s average, 10.01 M msg/s peak second  (after discarding 2.0 s / 20001344 msgs of warm-up)
+packets            2244901 received, 1.0 per recvmmsg call (2202571 calls, 44247852 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 500048, checksums ok 30090 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 50877083, delete 45012725, replace 11215406, execute 7826569, cancel 5038145
+cost per message   recvmmsg 18.6 ns + sequence/decode/apply 70.2 ns = 88.8 ns full path
+cost per packet    recvmmsg 829 ns, sequence/decode/apply 3126 ns
+latency (timer overhead of 5.2 ns is included in each per-message sample)
+  decode+apply per message             n=1562365    mean=66.7     p50=26      p90=173     p99=291     p99.9=407      p99.99=12031     max=736243 ns
+  decode+apply per msg, packet mean    n=315689     mean=67.6     p50=68      p90=84      p99=118     p99.9=543      p99.99=2079      max=4581 ns
+  recvmmsg return -> book updated      n=315689     mean=43582.7  p50=3455    p90=121855  p99=622591  p99.9=1179647  p99.99=1490943   max=3076036 ns
+  kernel rx stamp -> book updated      n=315689     mean=45873.4  p50=4735    p90=129023  p99=630783  p99.9=1179647  p99.99=1490943   max=3077937 ns
+  sender stamp -> book updated         n=315689     mean=46913.0  p50=5631    p90=130047  p99=630783  p99.9=1179647  p99.99=1490943   max=3080380 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

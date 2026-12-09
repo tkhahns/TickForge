@@ -1,0 +1,19 @@
+handler: 239.1.1.1:30001 on 127.0.0.1, SO_RCVBUF 128 MiB, ring 65536 slots x 2048 B, order map 2097152 slots, inline (1 thread), spin: plain, hypervisor detected
+
+==== feed handler report ====
+messages applied   9999809 in 10.00 s = 1.00 M msg/s average, 1.00 M msg/s peak second  (after discarding 2.0 s / 2000217 msgs of warm-up)
+packets            225058 received, 1.0 per recvmmsg call (222984 calls, 51285060 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 500020, checksums ok 2928 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 5304936, delete 4264419, replace 1130862, execute 788564, cancel 508317
+cost per message   recvmmsg 22.9 ns + sequence/decode/apply 85.5 ns = 108.4 ns full path
+cost per packet    recvmmsg 1019 ns, sequence/decode/apply 3798 ns
+latency (timer overhead of 5.2 ns is included in each per-message sample)
+  decode+apply per message             n=156325     mean=79.2     p50=27      p90=183     p99=327     p99.9=599      p99.99=10367     max=93643 ns
+  decode+apply per msg, packet mean    n=31644      mean=83.3     p50=75      p90=107     p99=175     p99.9=831      p99.99=4479      max=4900 ns
+  recvmmsg return -> book updated      n=31644      mean=3976.2   p50=3423    p90=4927    p99=11903   p99.9=66559    p99.99=208895    max=252660 ns
+  kernel rx stamp -> book updated      n=31644      mean=6564.5   p50=4607    p90=6591    p99=38399   p99.9=217087   p99.99=1867775   max=2710986 ns
+  sender stamp -> book updated         n=31644      mean=7631.8   p50=5503    p90=7935    p99=43007   p99.9=219135   p99.99=1867775   max=2712008 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

@@ -1,0 +1,5 @@
+{"src":"handler","event":"feed_up","seq":1,"n":0,"ts_ns":1794395481150968354,"mono_ns":2202970162941}
+{"src":"handler","event":"gap_open","seq":5741364,"n":263863,"ts_ns":1794395484155412384,"mono_ns":2205974607063}
+{"src":"handler","event":"gap_too_large","seq":5741364,"n":266085,"ts_ns":1794395484155440209,"mono_ns":2205974634900}
+{"src":"handler","event":"snapshot_start","seq":5741364,"n":0,"ts_ns":1794395484155465344,"mono_ns":2205974660037}
+{"src":"handler","event":"snapshot_loaded","seq":6019460,"n":50015,"ts_ns":1794395484197289207,"mono_ns":2206016483857}

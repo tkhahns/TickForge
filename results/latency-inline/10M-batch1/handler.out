@@ -1,0 +1,19 @@
+handler: 239.1.1.1:30001 on 127.0.0.1, SO_RCVBUF 128 MiB, ring 65536 slots x 2048 B, order map 2097152 slots, inline (1 thread), spin: plain, hypervisor detected
+
+==== feed handler report ====
+messages applied   100002328 in 10.00 s = 10.00 M msg/s average, 10.00 M msg/s peak second  (after discarding 2.0 s / 19997690 msgs of warm-up)
+packets            2245000 received, 1.3 per recvmmsg call (1673329 calls, 12796612 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 500048, checksums ok 30090 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+message mix        add 50877083, delete 45012725, replace 11215406, execute 7826569, cancel 5038145
+cost per message   recvmmsg 15.4 ns + sequence/decode/apply 66.7 ns = 82.1 ns full path
+cost per packet    recvmmsg 686 ns, sequence/decode/apply 2971 ns
+latency (timer overhead of 5.2 ns is included in each per-message sample)
+  decode+apply per message             n=1562412    mean=70.2     p50=26      p90=173     p99=291     p99.9=431      p99.99=11903     max=226665 ns
+  decode+apply per msg, packet mean    n=315700     mean=64.4     p50=61      p90=77      p99=118     p99.9=535      p99.99=1903      max=21927 ns
+  recvmmsg return -> book updated      n=315700     mean=17445.4  p50=3007    p90=51199   p99=210943  p99.9=348159   p99.99=647167    max=1405665 ns
+  kernel rx stamp -> book updated      n=315700     mean=73463.5  p50=4287    p90=172031  p99=1196031 p99.9=2719743  p99.99=3670015   max=3842924 ns
+  sender stamp -> book updated         n=315700     mean=74418.9  p50=5119    p90=174079  p99=1212415 p99.9=2719743  p99.99=3670015   max=3862255 ns
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

@@ -1,0 +1,203 @@
+{
+  "params": {
+    "trials": 20,
+    "stall_ms": 2000,
+    "reset_ms": 200,
+    "hang_ms": 1500,
+    "silence_timeout_ms": 750,
+    "gateway_heartbeat_timeout_ms": 1000,
+    "gateway_heartbeat_ms": 250,
+    "reorder_wait_us": 500,
+    "rerequest_retry_ms": 50,
+    "rate_msgs_per_s": 2000000,
+    "drop_every": 2000,
+    "loss_secs": 6,
+    "path": "loopback multicast, one host",
+    "date": "2026-11-11T10:55:24Z",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+    "git": "none"
+  },
+  "clock": "monotonic (CLOCK_MONOTONIC_RAW, one host)",
+  "scenarios": [
+    {
+      "event": "inject_loss",
+      "label": "Packet loss",
+      "in_mean": true,
+      "trials": 134,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 134,
+        "mean": 0.448224447761194,
+        "p50": 0.620909,
+        "p95": 0.829932,
+        "max": 0.865136,
+        "min": 0.056122
+      },
+      "recover_ms": {
+        "n": 134,
+        "mean": 1.1932561865671643,
+        "p50": 1.294282,
+        "p95": 1.570996,
+        "max": 5.84892,
+        "min": 0.655641
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_reorder",
+      "label": "Reordering",
+      "in_mean": true,
+      "trials": 134,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 134,
+        "mean": 0.4348878358208956,
+        "p50": 0.465063,
+        "p95": 0.826804,
+        "max": 0.904326,
+        "min": 0.058805
+      },
+      "recover_ms": {
+        "n": 134,
+        "mean": 0.4568861865671642,
+        "p50": 0.50792,
+        "p95": 0.855514,
+        "max": 0.942182,
+        "min": 0.084436
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_stall",
+      "label": "Feed stall",
+      "in_mean": true,
+      "trials": 20,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 20,
+        "mean": 749.4112461,
+        "p50": 749.3894,
+        "p95": 749.487729,
+        "max": 749.496743,
+        "min": 749.358487
+      },
+      "recover_ms": {
+        "n": 20,
+        "mean": 2000.6155463999999,
+        "p50": 2000.526307,
+        "p95": 2000.867904,
+        "max": 2002.341601,
+        "min": 2000.356166
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_session_reset",
+      "label": "Publisher restart",
+      "in_mean": true,
+      "trials": 20,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 20,
+        "mean": 200.3756617,
+        "p50": 200.39641,
+        "p95": 200.537777,
+        "max": 200.640524,
+        "min": 200.193734
+      },
+      "recover_ms": {
+        "n": 20,
+        "mean": 204.1985557,
+        "p50": 204.199641,
+        "p95": 205.134356,
+        "max": 205.4031,
+        "min": 203.419087
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_gw_hang",
+      "label": "Gateway hang",
+      "in_mean": true,
+      "trials": 20,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 20,
+        "mean": 998.80611715,
+        "p50": 999.056149,
+        "p95": 1000.116925,
+        "max": 1000.141043,
+        "min": 997.934675
+      },
+      "recover_ms": {
+        "n": 20,
+        "mean": 1500.70757385,
+        "p50": 1500.611452,
+        "p95": 1501.196878,
+        "max": 1501.275535,
+        "min": 1500.332841
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_burst_loss",
+      "label": "Burst loss",
+      "in_mean": false,
+      "trials": 1,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 1,
+        "mean": 6.406547,
+        "p50": 6.406547,
+        "p95": 6.406547,
+        "max": 6.406547,
+        "min": 6.406547
+      },
+      "recover_ms": {
+        "n": 1,
+        "mean": 21.275938,
+        "p50": 21.275938,
+        "p95": 21.275938,
+        "max": 21.275938,
+        "min": 21.275938
+      },
+      "wall_clock_moved_trials": 0
+    },
+    {
+      "event": "inject_gw_kill",
+      "label": "Gateway kill",
+      "in_mean": false,
+      "trials": 20,
+      "undetected": 0,
+      "unrecovered": 0,
+      "detect_ms": {
+        "n": 20,
+        "mean": 0.10750299999999999,
+        "p50": 0.096211,
+        "p95": 0.172117,
+        "max": 0.215318,
+        "min": 0.069438
+      },
+      "recover_ms": {
+        "n": 20,
+        "mean": 0.6287272500000001,
+        "p50": 0.565324,
+        "p95": 0.807903,
+        "max": 1.460932,
+        "min": 0.500576
+      },
+      "wall_clock_moved_trials": 0
+    }
+  ],
+  "mttd_ms": 389.8952274467164,
+  "mttr_ms": 741.4343636646269,
+  "scenarios_in_mean": 5,
+  "wall_clock_moved_trials": 0
+}

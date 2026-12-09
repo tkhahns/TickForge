@@ -1,0 +1,7 @@
+messages applied   100000010 in 10.00 s = 10.00 M msg/s average, 10.01 M msg/s peak second
+sequencing         gaps 0 (0 msgs), re-requests 0, replies 0 (0 stale), duplicates 0, unrecoverable 0, skipped msgs 0, stash drops 0
+loss counters      kernel RcvbufErrors 0, socket drops 0, softnet backlog drops 0, ring-full spins 0
+book               live orders 500046, checksums ok 25075 bad 0, unknown_ref 0, out_of_window 0, malformed 0, dup_add 0, overfill 0, ignored 0
+tick store         27055303 rows written to /root/tfwork/ticks/bbo (bbo), 0 dropped at the queue
+cost per message   recvmmsg 10.7 ns + sequence/decode/apply 64.1 ns = 74.8 ns full path
+RESULT             PASS (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

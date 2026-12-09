@@ -1,0 +1,81 @@
+{"src":"gateway","event":"gw_up","seq":1,"n":0,"ts_ns":1794394641698160575,"mono_ns":1363517271211}
+{"src":"gwsim","event":"inject_gw_hang","seq":1,"n":1500,"ts_ns":1794394641996778324,"mono_ns":1363815889083}
+{"src":"gateway","event":"gw_down","seq":102,"n":400,"ts_ns":1794394642996919258,"mono_ns":1364816030126,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":1,"n":0,"ts_ns":1794394643496867307,"mono_ns":1365315978240}
+{"src":"gateway","event":"gw_up","seq":102,"n":600,"ts_ns":1794394643497325986,"mono_ns":1365316436899}
+{"src":"gwsim","event":"inject_gw_hang","seq":2,"n":1500,"ts_ns":1794394644198890411,"mono_ns":1366018001388}
+{"src":"gateway","event":"gw_down","seq":982,"n":400,"ts_ns":1794394645196930294,"mono_ns":1367016041319,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":2,"n":0,"ts_ns":1794394645699325854,"mono_ns":1367518436978}
+{"src":"gateway","event":"gw_up","seq":982,"n":601,"ts_ns":1794394645699950439,"mono_ns":1367519061524}
+{"src":"gwsim","event":"inject_gw_hang","seq":3,"n":1500,"ts_ns":1794394646401321874,"mono_ns":1368220433025}
+{"src":"gateway","event":"gw_down","seq":1863,"n":400,"ts_ns":1794394647399337621,"mono_ns":1369218448889,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":3,"n":0,"ts_ns":1794394647901716024,"mono_ns":1369720827285}
+{"src":"gateway","event":"gw_up","seq":1863,"n":601,"ts_ns":1794394647902032076,"mono_ns":1369721143394}
+{"src":"gwsim","event":"inject_gw_hang","seq":4,"n":1500,"ts_ns":1794394648602734331,"mono_ns":1370421845629}
+{"src":"gateway","event":"gw_down","seq":2744,"n":400,"ts_ns":1794394649601825801,"mono_ns":1371420937283,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":4,"n":0,"ts_ns":1794394650102808214,"mono_ns":1371921919695}
+{"src":"gateway","event":"gw_up","seq":2744,"n":600,"ts_ns":1794394650103066937,"mono_ns":1371922178470}
+{"src":"gwsim","event":"inject_gw_hang","seq":5,"n":1500,"ts_ns":1794394650804201727,"mono_ns":1372623313335}
+{"src":"gateway","event":"gw_down","seq":3625,"n":400,"ts_ns":1794394651804318587,"mono_ns":1373623430260,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":5,"n":0,"ts_ns":1794394652304610741,"mono_ns":1374123722454}
+{"src":"gateway","event":"gw_up","seq":3625,"n":600,"ts_ns":1794394652305050309,"mono_ns":1374124161966}
+{"src":"gwsim","event":"inject_gw_hang","seq":6,"n":1500,"ts_ns":1794394653006395250,"mono_ns":1374825506975}
+{"src":"gateway","event":"gw_down","seq":4505,"n":400,"ts_ns":1794394654004359934,"mono_ns":1375823471848,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":6,"n":0,"ts_ns":1794394654506519998,"mono_ns":1376325631952}
+{"src":"gateway","event":"gw_up","seq":4505,"n":601,"ts_ns":1794394654506994512,"mono_ns":1376326106492}
+{"src":"gwsim","event":"inject_gw_hang","seq":7,"n":1500,"ts_ns":1794394655208947782,"mono_ns":1377028059817}
+{"src":"gateway","event":"gw_down","seq":5386,"n":400,"ts_ns":1794394656206882348,"mono_ns":1378025994492,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":7,"n":0,"ts_ns":1794394656709407119,"mono_ns":1378528519190}
+{"src":"gateway","event":"gw_up","seq":5386,"n":601,"ts_ns":1794394656709862362,"mono_ns":1378528974509}
+{"src":"gwsim","event":"inject_gw_hang","seq":8,"n":1500,"ts_ns":1794394657411377373,"mono_ns":1379230489551}
+{"src":"gateway","event":"gw_down","seq":6267,"n":400,"ts_ns":1794394658409380753,"mono_ns":1380228493127,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":8,"n":0,"ts_ns":1794394658911713351,"mono_ns":1380730825783}
+{"src":"gateway","event":"gw_up","seq":6267,"n":601,"ts_ns":1794394658911988556,"mono_ns":1380731101003}
+{"src":"gwsim","event":"inject_gw_hang","seq":9,"n":1500,"ts_ns":1794394659613894680,"mono_ns":1381433007153}
+{"src":"gateway","event":"gw_down","seq":7148,"n":400,"ts_ns":1794394660611895234,"mono_ns":1382431007870,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":9,"n":0,"ts_ns":1794394661114100398,"mono_ns":1382933213087}
+{"src":"gateway","event":"gw_up","seq":7148,"n":601,"ts_ns":1794394661114481939,"mono_ns":1382933594566}
+{"src":"gwsim","event":"inject_gw_hang","seq":10,"n":1500,"ts_ns":1794394661817745787,"mono_ns":1383636858455}
+{"src":"gateway","event":"gw_down","seq":8030,"n":400,"ts_ns":1794394662816867094,"mono_ns":1384635979964,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":10,"n":0,"ts_ns":1794394663318043483,"mono_ns":1385137156369}
+{"src":"gateway","event":"gw_up","seq":8030,"n":600,"ts_ns":1794394663318700641,"mono_ns":1385137813569}
+{"src":"gwsim","event":"inject_gw_hang","seq":11,"n":1500,"ts_ns":1794394664020242626,"mono_ns":1385839355647}
+{"src":"gateway","event":"gw_down","seq":8911,"n":400,"ts_ns":1794394665019288504,"mono_ns":1386838401636,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":11,"n":0,"ts_ns":1794394665520280471,"mono_ns":1387339393600}
+{"src":"gateway","event":"gw_up","seq":8911,"n":600,"ts_ns":1794394665520621861,"mono_ns":1387339735071}
+{"src":"gwsim","event":"inject_gw_hang","seq":12,"n":1500,"ts_ns":1794394666222818093,"mono_ns":1388041931291}
+{"src":"gateway","event":"gw_down","seq":9792,"n":400,"ts_ns":1794394667221851009,"mono_ns":1389040964426,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":12,"n":0,"ts_ns":1794394667722998431,"mono_ns":1389542111913}
+{"src":"gateway","event":"gw_up","seq":9792,"n":600,"ts_ns":1794394667723299479,"mono_ns":1389542412975}
+{"src":"gwsim","event":"inject_gw_hang","seq":13,"n":1500,"ts_ns":1794394668425282846,"mono_ns":1390244396344}
+{"src":"gateway","event":"gw_down","seq":10673,"n":400,"ts_ns":1794394669424338854,"mono_ns":1391243452535,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":13,"n":0,"ts_ns":1794394669925398592,"mono_ns":1391744512385}
+{"src":"gateway","event":"gw_up","seq":10673,"n":600,"ts_ns":1794394669925720279,"mono_ns":1391744834058}
+{"src":"gwsim","event":"inject_gw_hang","seq":14,"n":1500,"ts_ns":1794394670626433331,"mono_ns":1392445547177}
+{"src":"gateway","event":"gw_down","seq":11553,"n":400,"ts_ns":1794394671624433380,"mono_ns":1393443547388,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":14,"n":0,"ts_ns":1794394672126517774,"mono_ns":1393945631842}
+{"src":"gateway","event":"gw_up","seq":11553,"n":600,"ts_ns":1794394672126878184,"mono_ns":1393945992247}
+{"src":"gwsim","event":"inject_gw_hang","seq":15,"n":1500,"ts_ns":1794394672827799980,"mono_ns":1394646914108}
+{"src":"gateway","event":"gw_down","seq":12434,"n":400,"ts_ns":1794394673826855992,"mono_ns":1395645970257,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":15,"n":0,"ts_ns":1794394674328248808,"mono_ns":1396147363135}
+{"src":"gateway","event":"gw_up","seq":12434,"n":600,"ts_ns":1794394674328680393,"mono_ns":1396147794731}
+{"src":"gwsim","event":"inject_gw_hang","seq":16,"n":1500,"ts_ns":1794394675030311220,"mono_ns":1396849425613}
+{"src":"gateway","event":"gw_down","seq":13315,"n":400,"ts_ns":1794394676029437950,"mono_ns":1397848552443,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":16,"n":0,"ts_ns":1794394676530408534,"mono_ns":1398349522991}
+{"src":"gateway","event":"gw_up","seq":13315,"n":600,"ts_ns":1794394676530717734,"mono_ns":1398349832298}
+{"src":"gwsim","event":"inject_gw_hang","seq":17,"n":1500,"ts_ns":1794394677232844110,"mono_ns":1399051958730}
+{"src":"gateway","event":"gw_down","seq":14196,"n":400,"ts_ns":1794394678231971854,"mono_ns":1400051086638,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":17,"n":0,"ts_ns":1794394678733474959,"mono_ns":1400552589538}
+{"src":"gateway","event":"gw_up","seq":14196,"n":600,"ts_ns":1794394678734119427,"mono_ns":1400553234265}
+{"src":"gwsim","event":"inject_gw_hang","seq":18,"n":1500,"ts_ns":1794394679435307021,"mono_ns":1401254421946}
+{"src":"gateway","event":"gw_down","seq":15077,"n":399,"ts_ns":1794394680434339444,"mono_ns":1402253454420,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":18,"n":0,"ts_ns":1794394680935640366,"mono_ns":1402754755470}
+{"src":"gateway","event":"gw_up","seq":15077,"n":600,"ts_ns":1794394680936211376,"mono_ns":1402755326460}
+{"src":"gwsim","event":"inject_gw_hang","seq":19,"n":1500,"ts_ns":1794394681637718607,"mono_ns":1403456833749}
+{"src":"gateway","event":"gw_down","seq":15958,"n":400,"ts_ns":1794394682636864399,"mono_ns":1404455979681,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":19,"n":0,"ts_ns":1794394683138233768,"mono_ns":1404957349020}
+{"src":"gateway","event":"gw_up","seq":15958,"n":600,"ts_ns":1794394683138915289,"mono_ns":1404958030627}
+{"src":"gwsim","event":"inject_gw_hang","seq":20,"n":1500,"ts_ns":1794394683840294504,"mono_ns":1405659409824}
+{"src":"gateway","event":"gw_down","seq":16839,"n":400,"ts_ns":1794394684839361075,"mono_ns":1406658476581,"note":"heartbeat timeout"}
+{"src":"gwsim","event":"gw_hang_end","seq":20,"n":0,"ts_ns":1794394685340545563,"mono_ns":1407159660920}
+{"src":"gateway","event":"gw_up","seq":16839,"n":600,"ts_ns":1794394685340869656,"mono_ns":1407159985193}

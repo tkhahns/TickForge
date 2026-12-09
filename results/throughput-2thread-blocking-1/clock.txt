@@ -1,0 +1,2 @@
+clocksource tsc; over 5.0 s: CLOCK_MONOTONIC ran +0 ppm against CLOCK_MONOTONIC_RAW; wall clock stepped 0 times; adjtimex tick 10000..10000 us, freq +0.1 ppm
+clock check: clean

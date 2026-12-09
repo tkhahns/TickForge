@@ -1,0 +1,5 @@
+{"trials": 20, "stall_ms": 2000, "reset_ms": 200, "hang_ms": 1500, "silence_timeout_ms": 750,
+ "gateway_heartbeat_timeout_ms": 1000, "gateway_heartbeat_ms": 250, "reorder_wait_us": 500, "rerequest_retry_ms": 50,
+ "rate_msgs_per_s": 2000000, "drop_every": 2000, "loss_secs": 6, "path": "loopback multicast, one host",
+ "date": "2026-11-11T10:55:24Z", "kernel": "6.18.33.2-microsoft-standard-WSL2", "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+ "git": "none"}

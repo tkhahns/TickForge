@@ -1,0 +1,17 @@
+sim: sent 396001522 msgs in 8886496 packets over 22.00 s = 18.00 M msg/s, 404 k pkt/s, 4.47 Gbit/s payload; dropped at source 0, swapped 0, duplicated 0 pkts; max lag behind schedule 20698 us
+==== feed handler report ====
+messages applied   20334398 in 1.65 s = 12.30 M msg/s average, 14.09 M msg/s peak second  (after discarding 2.0 s / 23492575 msgs of warm-up)
+packets            8069849 received, 1.0 per recvmmsg call (7767621 calls, 36276686 empty polls), 20 heartbeats, 0 truncated, 0 runts
+sequencing         gaps 1 (168722 msgs), re-requests 455035, replies 455023 (0 stale), duplicates 0, unrecoverable 2, skipped msgs 352174549, stash drops 8313513
+loss counters      kernel RcvbufErrors 41438, socket drops 41438, softnet backlog drops 0, ring-full spins 119710042
+session            feed silences 0, session resets 0, late joins 0, snapshots loaded 0 (failed 0)
+book               live orders 570482, checksums ok 10919 bad 44, unknown_ref 99111, out_of_window 0, malformed 0, dup_add 22, overfill 0, ignored 0
+message mix        add 18758099, delete 16308742, replace 4074874, execute 2843793, cancel 1830502
+cost per message   recvmmsg 301.6 ns + sequence/decode/apply 14.1 ns = 315.8 ns full path
+cost per packet    recvmmsg 760 ns, sequence/decode/apply 0 ns
+latency (timer overhead of 6.0 ns is included in each per-message sample)
+  decode+apply per message             n=211051     mean=92.1     p50=31      p90=209     p99=395     p99.9=679      p99.99=17663     max=68705 ns
+  decode+apply per msg, packet mean    n=0          mean=0.0      p50=0       p90=0       p99=0       p99.9=0        p99.99=0         max=0 ns
+  recvmmsg return -> book updated      n=0          mean=0.0      p50=0       p90=0       p99=0       p99.9=0        p99.99=0         max=0 ns
+  gap open -> gap closed               n=1          mean=22057449.0 p50=22057449 p90=22057449 p99=22057449 p99.9=22057449 p99.99=22057449  max=22057449 us
+RESULT             FAIL (gate: 0 gaps, 0 RcvbufErrors, 0 socket drops, 0 checksum mismatches)

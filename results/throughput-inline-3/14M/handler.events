@@ -1,0 +1,7 @@
+{"src":"handler","event":"feed_up","seq":1,"n":0,"ts_ns":1794394279970734213,"mono_ns":1001789815029}
+{"src":"handler","event":"gap_open","seq":70679392,"n":14731,"ts_ns":1794394285141777675,"mono_ns":1006960858584}
+{"src":"handler","event":"gap_unrecoverable","seq":91192704,"n":4181238,"ts_ns":1794394303375142644,"mono_ns":1025194223746}
+{"src":"handler","event":"gap_skipped","seq":91192704,"n":0,"ts_ns":1794394303375330540,"mono_ns":1025194411830}
+{"src":"handler","event":"gap_unrecoverable","seq":95555943,"n":212444540,"ts_ns":1794394303687450110,"mono_ns":1025506531404}
+{"src":"handler","event":"gap_skipped","seq":95555943,"n":0,"ts_ns":1794394303687498043,"mono_ns":1025506579345}
+{"src":"handler","event":"gap_close","seq":0,"n":18545824,"ts_ns":1794394303687500487,"mono_ns":1025506581797}

@@ -1,0 +1,6 @@
+44,576 lines, 44,576 completed calls
+thread                syscall       result       calls   mean us   p50 us   p99 us    max us  total ms
+3430 tf-reader        recvmmsg      EAGAIN      40,355      50.7     57.0     94.0     980.0    2045.8
+3430 tf-reader        recvmmsg      ok           4,215      77.6     75.0    148.0    1401.0     327.0
+3430 tf-reader        epoll_wait    empty            6    1132.7   1132.0   1158.0    1158.0       6.8
+thread 3430 tf-reader: 107,712 datagrams in 4,215 successful recvmmsg calls = 25.6 per call

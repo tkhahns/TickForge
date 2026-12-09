@@ -1,0 +1,1 @@
+{"live":500451,"order_slots":2097152,"order_map_mib":32,"prefetch":true,"thp":true,"mean_ns":51.84,"best_ns":51.27,"worst_ns":52.42,"timer_overhead_ns":5.95,"msg_ns":{"n":524256,"mean":62.64,"p50":23,"p90":165,"p99":287,"p99_9":403,"p99_99":9855,"max":152663},"pkt_ns_per_msg":{"n":101214,"mean":51.04,"p50":48,"p90":56,"p99":95,"p99_9":323,"p99_99":1647,"max":8285},"pass":true}

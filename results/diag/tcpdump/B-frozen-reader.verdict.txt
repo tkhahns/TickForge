@@ -1,0 +1,8 @@
+capture: 224,889 feed datagrams to port 30001 carrying 10,000,829 messages over 6.08 s, 20 heartbeats, 1 session(s)
+wire:    0 sequence gaps (0 messages missing), 0 duplicates, 0 overlapping
+recover: 0 re-requests to port 30002 asking for 0 messages, 0 replies carrying 0 messages; 1 snapshot connection to TCP port 30003
+tcpdump: 0 packets dropped by the capture itself
+handler: 1 gaps (263,863 messages), 0 re-requests, 1 snapshots loaded, RcvbufErrors 5938, socket drops 5938, applied 9,722,732 messages, book checksums 3,345 ok / 0 bad
+verdict: ONLY IN THE HANDLER: every sequence number is in the capture, yet the handler saw gaps. The packets arrived and were dropped on this host (RcvbufErrors 5938): the reader was too slow or was descheduled.
+   19:11:24.158192 IP 127.0.0.1.50814 > 127.0.0.1.30003: Flags [S], seq 3985829649, win 65495, options [mss 65495
+   19:11:24.159647 IP 127.0.0.1.30003 > 127.0.0.1.50814: Flags [S.], seq 2787492979, ack 3985829650, win 65483, o

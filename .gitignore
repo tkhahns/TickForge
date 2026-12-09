@@ -1,0 +1,20 @@
+# build output
+build/
+build-tsan/
+build-asan/
+
+# Python environment and caches
+.venv/
+__pycache__/
+
+# large or regenerable run artefacts (the reports derived from them are kept in results/)
+*.pcap
+*.parquet
+
+# private inputs this project was built from; kept locally, not published
+TickForge Build Guide.md
+tickforge-ref.tar.gz
+
+# local agent and editor state
+.claude/
+.vscode/

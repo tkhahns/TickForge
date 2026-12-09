@@ -1,0 +1,6 @@
+ offered    sent  applied     messages  gaps RcvbufErr sockdrop   chk ok/bad  rx ns apply ns full ns pkt/call  lag ms  result
+-----------------------------------------------------------------------------------------------------------------------------
+     16M   16.00    28.39   25,421,667     1     23100    23100     13657/44  229.4     44.4   273.8      2.2    46.1  FAIL
+     18M   18.00    11.60   15,616,077     1     90358    90358       7772/0  437.0     19.1   456.1      1.9    81.4  FAIL
+
+highest pass: none; first fail: 16M msg/s (FAIL)
